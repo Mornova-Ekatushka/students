@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <math.h>
 int main(){
     double h_sm, w_sm, d_sm;
     double p_dvp, p_dsp, p_wood;
